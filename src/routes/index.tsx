@@ -1,4 +1,4 @@
-import { createFileRoute } from '@tanstack/react-router'
+import { createFileRoute, Link } from '@tanstack/react-router'
 import { useEffect, useState, useRef, useCallback, useMemo } from 'react'
 import { Settings } from 'lucide-react'
 import { 
@@ -233,7 +233,13 @@ function Home() {
   return (
     <div className="relative flex h-screen bg-gray-900">
       {/* Settings Button */}
-      <div className="absolute z-50 top-5 right-5">
+      <div className="absolute z-50 flex gap-3 top-5 right-5">
+        <Link
+          to="/jeu"
+          className="px-3 py-2 text-sm font-semibold text-white transition-opacity rounded-full bg-cyan-600 hover:opacity-90 focus:outline-none focus:ring-2 focus:ring-cyan-400"
+        >
+          Jouer
+        </Link>
         <button
           onClick={() => setIsSettingsOpen(true)}
           className="flex items-center justify-center w-10 h-10 text-white transition-opacity rounded-full bg-gradient-to-r from-orange-500 to-red-600 hover:opacity-90 focus:outline-none focus:ring-2 focus:ring-orange-500"
